@@ -1016,11 +1016,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Projektek\\C#\\KvizJatek\\KvizJatek.csproj",
+      "projectUniqueName": "D:\\Projektek\\C#\\KvizJatek másolata\\KvizJatek.csproj",
       "projectName": "KvizJatek",
-      "projectPath": "D:\\Projektek\\C#\\KvizJatek\\KvizJatek.csproj",
+      "projectPath": "D:\\Projektek\\C#\\KvizJatek másolata\\KvizJatek.csproj",
       "packagesPath": "C:\\Users\\mrcolorblade\\.nuget\\packages\\",
-      "outputPath": "D:\\Projektek\\C#\\KvizJatek\\obj\\",
+      "outputPath": "D:\\Projektek\\C#\\KvizJatek másolata\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

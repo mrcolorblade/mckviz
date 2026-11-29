@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FRY6FlRUfm8=",
+  "dgSpecHash": "YWVEuBL5duU=",
   "success": true,
-  "projectFilePath": "D:\\Projektek\\C#\\KvizJatek\\KvizJatek.csproj",
+  "projectFilePath": "D:\\Projektek\\C#\\KvizJatek másolata\\KvizJatek.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mrcolorblade\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.21\\microsoft.bcl.cryptography.9.0.21.nupkg.sha512",
     "C:\\Users\\mrcolorblade\\.nuget\\packages\\microsoft.data.sqlclient\\7.1.2\\microsoft.data.sqlclient.7.1.2.nupkg.sha512",
